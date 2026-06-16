@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/react-portfolio/static/css/main.98381cc8.css",
-    "main.js": "/react-portfolio/static/js/main.0edc3839.js",
+    "main.js": "/react-portfolio/static/js/main.27b995bd.js",
     "static/media/20260324_220115.jpg": "/react-portfolio/static/media/20260324_220115.fbe37bf9ae10a8d5cc45.jpg",
     "static/media/20250523_130045.jpg": "/react-portfolio/static/media/20250523_130045.0ae7152c1ec71a0e5284.jpg",
     "static/media/20250523_144947.jpg": "/react-portfolio/static/media/20250523_144947.ccecf44df475af7b5e0c.jpg",
@@ -14,6 +14,6 @@
   },
   "entrypoints": [
     "static/css/main.98381cc8.css",
-    "static/js/main.0edc3839.js"
+    "static/js/main.27b995bd.js"
   ]
 }
