@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/react-portfolio/static/css/main.98381cc8.css",
+    "main.js": "/react-portfolio/static/js/main.0edc3839.js",
+    "static/media/20260324_220115.jpg": "/react-portfolio/static/media/20260324_220115.fbe37bf9ae10a8d5cc45.jpg",
+    "static/media/20250523_130045.jpg": "/react-portfolio/static/media/20250523_130045.0ae7152c1ec71a0e5284.jpg",
+    "static/media/20250523_144947.jpg": "/react-portfolio/static/media/20250523_144947.ccecf44df475af7b5e0c.jpg",
+    "static/media/20241030_140937.jpg": "/react-portfolio/static/media/20241030_140937.628d9d593724d568e907.jpg",
+    "static/media/IMG_0077.jpg": "/react-portfolio/static/media/IMG_0077.a45cc9e9770cf909c651.jpg",
+    "static/media/IMG_20260304_175012.jpg": "/react-portfolio/static/media/IMG_20260304_175012.731f9048f78ed2444255.jpg",
+    "static/media/P5.js_icon.svg.png": "/react-portfolio/static/media/P5.js_icon.svg.898bc10614f5284a0d0c.png",
+    "static/media/Weather.webp": "/react-portfolio/static/media/Weather.339cd3baf6f235f9bb0d.webp",
+    "index.html": "/react-portfolio/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.98381cc8.css",
+    "static/js/main.0edc3839.js"
+  ]
+}
