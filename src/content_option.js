@@ -12,9 +12,9 @@ const meta = {
 const introdata = {
     title: "I'm Matthew Cheung",
     animated: {
-        first: "I build things that matter",
-        second: "I engineer trading systems",
-        third: "I turn ideas into software",
+        first: "I work at the intersection of code and markets",
+        second: "I build functional, high-performance software",
+        third: "I like complex problems and creative solutions",
     },
     description: "CS student at Queen's University with a passion for software engineering and finance. I've built everything from e-commerce platforms to live algorithmic trading systems.",
     your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
