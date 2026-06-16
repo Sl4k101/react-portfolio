@@ -23,10 +23,13 @@ export const Portfolio = () => {
           {dataportfolio.map((data, i) => {
             return (
               <div key={i} className="po_item">
-                <img src={data.img} alt="" />
+                <img src={data.img} alt={data.description} />
                 <div className="content">
                   <p>{data.description}</p>
-                  <a href={data.link}>view project</a>
+                  {data.link
+                    ? <a href={data.link} target="_blank" rel="noreferrer">view project</a>
+                    : <span className="coming_soon">Coming Soon</span>
+                  }
                 </div>
               </div>
             );

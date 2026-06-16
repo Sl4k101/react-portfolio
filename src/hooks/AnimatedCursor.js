@@ -206,7 +206,7 @@ function CursorCore({
       const clickableEls = document.querySelectorAll(clickables.join(','))
   
       clickableEls.forEach((el) => {
-        el.style.cursor = 'none'
+        el.style.cursor = ''
   
         el.addEventListener('mouseover', () => {
           setIsActive(true)
@@ -280,7 +280,7 @@ function CursorCore({
     }
   
     // Hide / Show global cursor
-    document.body.style.cursor = 'none'
+    document.body.style.cursor = ''
   
     return (
       <React.Fragment>
