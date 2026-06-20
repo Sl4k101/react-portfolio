@@ -5,29 +5,39 @@
 }
 
 .page-enter {
+    -webkit-transform: translateY(100%);
     transform: translateY(100%);
 }
 
 .page-enter-active {
-    transform: translateY(0%);
-    transition: all 400ms ease-out;
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+    transition: all .4s ease-out;
+}
+
+.page-transition-wrapper {
+    min-height: 100%;
+    width: 100%;
 }
 
 .page-exit {
-    transform: translateY(0%);
-    position: absolute;
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+}
+
+.page-exit,
+.page-exit-active {
+    background-color: var(--bg-color);
     left: 0;
+    position: absolute;
     right: 0;
     top: 0;
 }
 
 .page-exit-active {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 0;
+    -webkit-transform: translateY(-130%);
     transform: translateY(-130%);
-    transition: all 400ms ease-out;
+    transition: all .4s ease-out;
 }
 
 @media (min-width: 1400px) {

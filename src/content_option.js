@@ -12,9 +12,9 @@ const meta = {
 const introdata = {
     title: "I'm Matthew Cheung",
     animated: {
-        first: "I work at the intersection of code and markets",
-        second: "I build functional, high-performance software",
-        third: "I like complex problems and creative solutions",
+        first: "I build software",
+        second: "Finance & Computer Science",
+        third: "Help I can't stop typing descriptors!",
     },
     description: "CS student at Queen's University with a passion for software engineering and finance. I've built everything from e-commerce platforms to live algorithmic trading systems.",
     your_img_url: "https://images.unsplash.com/photo-1514790193030-c89d266d5a9d",
@@ -88,7 +88,7 @@ const skills = [
 const services = [
     {
         title: "Full-Stack Development",
-        description: "Building end-to-end web applications — from database design and backend APIs to polished, responsive front-end interfaces.",
+        description: "Building end-to-end web applications, from database design and backend APIs to polished, responsive front-end interfaces.",
     },
     {
         title: "Algorithmic Trading Systems",
@@ -126,7 +126,7 @@ const dataportfolio = [
 const contactConfig = {
     YOUR_EMAIL: "matthewc0127@gmail.com",
     YOUR_FONE: "+1 (514) 451-7593",
-    description: "Whether you have a project in mind, a role to discuss, or just want to connect — feel free to reach out. I'm always open to interesting conversations.",
+    description: "Whether you have a project in mind, a role to discuss, or just want to connect, feel free to reach out. I'm always open to interesting conversations.",
     // creat an emailjs.com account
     // check out this tutorial https://www.emailjs.com/docs/examples/reactjs/
     YOUR_SERVICE_ID: "service_p9n6kfa",

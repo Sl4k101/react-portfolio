@@ -170,8 +170,9 @@ section {
     color: var(--primary-color);
 }
 
-#button_h:hover {
-    color: var(--primary-color)
+#button_h:hover,
+#button_r:hover {
+    color: var(--primary-color);
 }
 
 .intro_sec .h_bg-image .block {
@@ -190,6 +191,21 @@ section {
     align-items: center;
     flex-direction: column;
     justify-content: center;
+}
+
+@media (max-width:991.98px) {
+    .intro_btn-action {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .intro_btn-action .ac_btn,
+    .intro_btn-action a {
+        margin-right: 0;
+        margin-bottom: 12px;
+        width: fit-content;
+    }
 }
 
 @media (max-width:991.98px) {

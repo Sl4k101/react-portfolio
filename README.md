@@ -1,38 +1,38 @@
-### Description
+# Matthew Cheung — Portfolio
 
-A simple portfolio template for developer/designers built with React. 
+Personal portfolio site built with React.
 
-### [live preview](https://ubaimutl.github.io/react-portfolio/)
+**Live:** https://sl4k101.github.io/react-portfolio/
 
-[![react portfoiio](src/assets/images/react%20portfolio%20gif.gif)](https://ubaimutl.github.io/react-portfolio/)
+### Stack
 
-### Features
+- React + React Router
+- React Bootstrap
+- EmailJS (contact form)
+- GitHub Pages
 
-- Fully Responsive
-- Multi-Page Layout
-- Contact Form With EmailJs
-- React-Bootstrap
-- Edit Content From One Place
+### Local Development
 
-### Setup
+Install dependencies:
 
-Get the code
+```
+yarn install
+```
 
-<pre>git clone https://github.com/ubaimutl/react-portfolio.git</pre>
- 
-Install required dependencies
+Start dev server:
 
-<pre>yarn install</pre>
+```
+yarn start
+```
 
+### Deployment
 
-Start the server
+```
+yarn deploy
+```
 
-<pre>yarn start</pre>
+Builds and pushes to the `gh-pages` branch, which GitHub Pages serves automatically.
 
-### More
+### Content
 
-Modify pages content in  `src/content_option.js`.
-
-### Thanks
-
-If you like this portfolio template don't forget give it a ⭐ 
+All page content (bio, projects, skills, contact info) lives in `src/content_option.js`.

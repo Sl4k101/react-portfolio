@@ -1,12 +1,14 @@
 import React, { useState } from "react";
 import "./style.css";
 import { VscGrabber, VscClose } from "react-icons/vsc";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { logotext ,socialprofils } from "../content_option";
 import Themetoggle from "../components/themetoggle";
 
 const Headermain = () => {
   const [isActive, setActive] = useState("false");
+  const location = useLocation();
+  const isHome = location.pathname === "/";
 
   const handleToggle = () => {
     setActive(!isActive);
@@ -17,9 +19,11 @@ const Headermain = () => {
     <>
       <header className="fixed-top site__header">
         <div className="d-flex align-items-center justify-content-between">
-          <Link  className="navbar-brand nav_ac" to="/">
-            {logotext}
-          </Link>
+          {isHome ? (
+            <span className="navbar-brand nav_ac">{logotext}</span>
+          ) : (
+            <Link className="navbar-brand nav_ac" to="/">{logotext}</Link>
+          )}
           <div className="d-flex align-items-center">
           <Themetoggle />
           <button className="menu__button  nav_ac" onClick={handleToggle}>

@@ -53,6 +53,17 @@ export const Home = () => {
                       <div className="ring three"></div>
                     </div>
                   </Link>
+                  <a
+                    href={`${process.env.PUBLIC_URL}/Matt Cheung Resume.pdf`}
+                    download="Matt Cheung Resume.pdf"
+                  >
+                    <div id="button_r" className="ac_btn btn">
+                      Resume
+                      <div className="ring one"></div>
+                      <div className="ring two"></div>
+                      <div className="ring three"></div>
+                    </div>
+                  </a>
                 </div>
               </div>
             </div>
