@@ -2,7 +2,7 @@
     "name": "matthew-cheung-portfolio",
     "version": "0.1.0",
     "private": true,
-    "homepage": "https://Sl4k101.github.io/react-portfolio",
+    "homepage": "https://mattcheung.com",
     "dependencies": {
         "bootstrap": "^5.2.3",
         "emailjs-com": "^3.2.0",
