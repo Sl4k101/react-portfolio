@@ -12,7 +12,7 @@ const meta = {
 const introdata = {
     title: "I'm Matthew Cheung",
     animated: {
-        first: "I build software",
+        first: "Sofrtware Developer",
         second: "Finance & Computer Science",
         third: "Help I can't stop typing descriptors!",
     },
